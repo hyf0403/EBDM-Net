@@ -22,12 +22,13 @@ The overall framework of EBDM-Net is shown below:
 If you use EBDM-Net in your research, please cite [our paper](https://doi.org/10.1109/TGRS.2026.3705087).
 
 ```bibtex
-@article{huang2026ebdmnet,
-  author  = {Huang, Y. and Zhang, Y. and Akoudad, Y. and Gao, W. and Chen, J.},
-  title   = {An Endmember Bundles-Guided Dual-Branch Multiscale Network
-             for Nonlinear Unmixing},
-  journal = {IEEE Transactions on Geoscience and Remote Sensing},
-  year    = {2026},
-  doi     = {10.1109/TGRS.2026.3705087}
-}
+@ARTICLE{EBDM-Net2026,
+  author={Huang, Yefei and Zhang, Yu and Akoudad, Youssef and Gao, Wei and Chen, Jie},
+  journal={IEEE Transactions on Geoscience and Remote Sensing}, 
+  title={An Endmember Bundles-Guided Dual-Branch Multiscale Network for Nonlinear Unmixing}, 
+  year={2026},
+  volume={64},
+  number={},
+  pages={5518415-5518415},
+  doi={10.1109/TGRS.2026.3705087}}
 ```
