@@ -10,6 +10,8 @@ Nonlinear mixing and spectral variability complicate hyperspectral unmixing. The
 
 ## Overview
 
+The overall framework of EBDM-Net is shown below:
+
 <!-- Upload the architecture figure to figures/framework.png in the repository. -->
 <p align="center">
   <img src="EBDM-Net.png" alt="Overall architecture of EBDM-Net" width="100%">
