@@ -38,4 +38,4 @@ If you use EBDM-Net in your research, please cite [our paper](https://doi.org/10
 For any questions or suggestions, please feel free to contact me.
 
 📧 <yefeihuang243@gmail.com><br>
-📧 <2222408057@ujs.edu.cn>
+📧 <2222408057@stmail.ujs.edu.cn>
