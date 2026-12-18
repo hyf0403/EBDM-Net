@@ -38,4 +38,4 @@ If you use EBDM-Net in your research, please cite [our paper](https://doi.org/10
 If you have any questions about this paper or the code, please feel free to contact me.
 
 **Yefei Huang**<br>
-Email: [Email address 1](mailto:Email address 1) or [Email address 2](mailto:Email address 2)
+Email: [Email address 1](yefeihuang243@gmail.com) or [Email address 2](mailto:Email address 2)
