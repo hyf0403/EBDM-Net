@@ -36,5 +36,6 @@ If you use EBDM-Net in your research, please cite [our paper](https://doi.org/10
 ## Contact
 
 For any questions or suggestions, please feel free to contact me.
-📧 <xxx@xxx.com><br>
-📧 <xxx@xxx.com>
+
+📧 <yefeihuang243@gamil.com><br>
+📧 <@xxx.com>
