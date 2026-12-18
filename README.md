@@ -14,3 +14,18 @@ Nonlinear mixing and spectral variability complicate hyperspectral unmixing. The
 <p align="center">
   <img src="EBDM-Net.png" alt="Overall architecture of EBDM-Net" width="100%">
 </p>
+
+## Citation
+
+If you use EBDM-Net in your research, please cite [our paper](https://doi.org/10.1109/TGRS.2026.3705087).
+
+```bibtex
+@article{huang2026ebdmnet,
+  author  = {Huang, Y. and Zhang, Y. and Akoudad, Y. and Gao, W. and Chen, J.},
+  title   = {An Endmember Bundles-Guided Dual-Branch Multiscale Network
+             for Nonlinear Unmixing},
+  journal = {IEEE Transactions on Geoscience and Remote Sensing},
+  year    = {2026},
+  doi     = {10.1109/TGRS.2026.3705087}
+}
+```
