@@ -32,3 +32,10 @@ If you use EBDM-Net in your research, please cite [our paper](https://doi.org/10
   pages={5518415-5518415},
   doi={10.1109/TGRS.2026.3705087}}
 ```
+
+## Contact
+
+For questions about the paper or code, please contact either of the authors below.
+
+- **Yefei Huang** · `[Email address 1]`
+- **[Author name]** · `[Email address 2]`
