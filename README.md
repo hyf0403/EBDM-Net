@@ -35,7 +35,7 @@ If you use EBDM-Net in your research, please cite [our paper](https://doi.org/10
 
 ## Contact
 
-For questions about the paper or code, please contact either of the authors below.
+If you have any questions about this paper or the code, please feel free to contact me.
 
-- **Yefei Huang** · `[Email address 1]`
-- **[Author name]** · `[Email address 2]`
+**Yefei Huang**<br>
+Email: [Email address 1](mailto:Email address 1) or [Email address 2](mailto:Email address 2)
